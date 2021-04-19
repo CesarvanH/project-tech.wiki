@@ -1,11 +1,11 @@
 # Ideeën
-Dungeons and dragons dungeon finder.
+## Dungeons and dragons dungeon finder.
 Hier is het concept eigenlijk dat een gebruiker de mogelijkheid krijgt om zijn eigen profiel op te zetten. Hier worden dingen gevraagd zoals: “Are you a Dungeon master or a player?” Op basis van dit antwoord worden er dan nog meer vragen gesteld waaronder ook de locatie omdat dit belangrijk is voor het regelen van een campaign in de buurt. Nadat het profiel opgezet is wordt de app een soort Tinder voor het vinden van mensen die een goede asset zouden zijn voor de campaign waar je de dungeon master bent of juist het vinden van een leuke campaign wanneer je een speler bent.
 
 ![](https://github.com/CesarvanH/project-tech/blob/main/week-1/pt/images/Dungeon-Finder-Logo-1.0.png)
 
 
-# Recepten matchen met koelkast inhoud.
+## Recepten matchen met koelkast inhoud.
 Het concept van de matchende koelkast inhoud is eigenlijk gebaseerd op een probleem waar ik nog elke dag tegenaan loop. Het is al 6 uur, je moet avondeten maar hebt geen zin om nog boodschappen te doen. Je opent de koelkast en vind 4 ingrediënten maar hebt geen idee wat je er mee aanmoet. Hiervoor is dit concept de perfecte oplossing. Op basis van je eigen koelkast inhoud vinden wij het beste recept dat matcht met je ingrediënten wat er voor zorgt dat je niet opnieuw ingrediënten hoeft te kopen.
 
 ![](https://github.com/CesarvanH/project-tech/blob/main/week-1/pt/images/Fridge-Ditch.png)
