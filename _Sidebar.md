@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/CesarvanH/project-tech/wiki/concept)
+* [Ideas & Concept](https://github.com/CesarvanH/project-tech/wiki/Ideas-&-Concept)
 * [Job Stories](https://github.com/CesarvanH/project-tech/wiki/story)
 * [Requirements](https://github.com/CesarvanH/project-tech/wiki/requirements)
 * [Interface](https://github.com/CesarvanH/project-tech/wiki/interface)
