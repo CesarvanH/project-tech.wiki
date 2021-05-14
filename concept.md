@@ -1,4 +1,4 @@
-# Ideeën
+# Ideas & Concept
 ## Dungeons and dragons dungeon finder.
 Hier is het concept eigenlijk dat een gebruiker de mogelijkheid krijgt om zijn eigen profiel op te zetten. Hier worden dingen gevraagd zoals: “Are you a Dungeon master or a player?” Op basis van dit antwoord worden er dan nog meer vragen gesteld waaronder ook de locatie omdat dit belangrijk is voor het regelen van een campaign in de buurt. Nadat het profiel opgezet is wordt de app een soort Tinder voor het vinden van mensen die een goede asset zouden zijn voor de campaign waar je de dungeon master bent of juist het vinden van een leuke campaign wanneer je een speler bent.
 
