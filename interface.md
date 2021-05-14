@@ -5,7 +5,7 @@
 ![](https://github.com/CesarvanH/project-tech/blob/main/images/screens/Loged-in-Peren.png)
 ![](https://github.com/CesarvanH/project-tech/blob/main/images/screens/Loged-in-Peren-Yog.png)
 ![](https://github.com/CesarvanH/project-tech/blob/main/images/screens/Results.png)
-![](https://github.com/CesarvanH/project-tech/blob/main/images/screens/Resepes.png)
+![](https://github.com/CesarvanH/project-tech/blob/main/images/screens/Recepes.png)
 
 ## Wireframe
 [Fridge Ditch](https://www.figma.com/file/ExPrKXxqZPoibqppyWW9lW/FRIDGE-DITCH?node-id=0%3A1)
