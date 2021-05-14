@@ -18,6 +18,3 @@ De doelgroep van Fridge Ditch zullen studenten zijn. Als ik van ervaring spreek 
 
 ## Look and feel
 Voor de Look and feel heb ik gekozen voor een fris kleurenpalet wat ook vaak te zien is bij koelkasten van bijvoorbeeld “Smeg” verder wil ik gebruik maken van 3d modellen die ik zelf gemoduleerd heb en indien nodig gewoon een afbeelding. De feel van de website moet een beetje old school worden en is gebaseerd op de jaren 70.
-
-# Wireframe
-https://www.figma.com/file/ExPrKXxqZPoibqppyWW9lW/FRIDGE-DITCH?node-id=0%3A1
