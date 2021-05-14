@@ -10,10 +10,6 @@ Het concept van de matchende koelkast inhoud is eigenlijk gebaseerd op een probl
 
 ![](https://github.com/CesarvanH/project-tech/blob/main/week-1/pt/images/Fridge-Ditch.png)
 
-
-
-
-
 # Definitief idee
 Voor mijn definitieve idee heb ik voor het “Recepten matchen met koelkast inhoud” gekozen. Zoals hierboven te zien noem ik dit idee “Fridge Ditch” en zal ik voortaan ook naar dit idee verwijzen met deze naam. Ik heb voor Fridge Ditch gekozen omdat ik van mening ben dat ik hierin leukere functies kan verwerken en dingen zoals het maken van een account interessant kan worden. Ook is dit een idee waarmee ik mijzelf kan helpen in het alledaagse leven en is dit concept wat ik als student nog elke dag mis. 
 
@@ -22,13 +18,6 @@ De doelgroep van Fridge Ditch zullen studenten zijn. Als ik van ervaring spreek 
 
 ## Look and feel
 Voor de Look and feel heb ik gekozen voor een fris kleurenpalet wat ook vaak te zien is bij koelkasten van bijvoorbeeld “Smeg” verder wil ik gebruik maken van 3d modellen die ik zelf gemoduleerd heb en indien nodig gewoon een afbeelding. De feel van de website moet een beetje old school worden en is gebaseerd op de jaren 70.
-
-# Requirement list
-De app moet een gepersonaliseerd account hebben met daarin alle voorkeuren van de gebruiker. 
-De app  moet een database hebben vol met recepten.
-De app moet een functie hebben om de mogelijkheid te bieden om toch nog wat ingrediënten toe te voegen aan een recept dat bij de supermarkt gehaald moet worden.
-De app moet een API hebben van supermarkten in Nederland om de prijs van producten te zien.
-De gebruiker moet recepten bij zijn favorieten kunnen zetten en deze moeten eerder worden aangeboden wanneer de juiste spullen in huis zijn.
 
 # Wireframe
 https://www.figma.com/file/ExPrKXxqZPoibqppyWW9lW/FRIDGE-DITCH?node-id=0%3A1
