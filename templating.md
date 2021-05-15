@@ -1,1 +1,3 @@
 # Templating engine
+
+De templating engine die ik gebruik is zoals eerder vermeld Handlebars. Dit is omdat handlebars naar mijn mening niet alleen de meest logische vorm van templating is maar ook optisch het meest overzichtelijk. Ook maak ik hiervan gebruik omdat Janno ervaren is met Handlebars en ik hierdoor makkelijker vragen kan stellen en de rest van mijn groep ook met handlebars aan de slag gaat. 
