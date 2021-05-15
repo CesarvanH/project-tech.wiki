@@ -11,7 +11,6 @@
 * [Command Line](https://github.com/CesarvanH/project-tech/wiki/cli)
 * [Coding standards](https://github.com/CesarvanH/project-tech/wiki/standards)
 * [Linters](https://github.com/CesarvanH/project-tech/wiki/linters)
-* [Deployment](https://github.com/CesarvanH/project-tech/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/CesarvanH/project-tech/wiki/templating)
 * [Database structure](https://github.com/CesarvanH/project-tech/wiki/database)
