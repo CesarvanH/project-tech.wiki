@@ -1,1 +1,2 @@
 # JavaScript concepts
+Om het DOM te editen bij bijvoorbeeld het toevoegen van een nieuw recept maak ik gebruik van een features.js file. Verder gebruik ik ook voor het reguleren van de database aparte files zodat mijn index.js niet te crowded wordt met code en alles goed is verzameld in hun eigen file. 
