@@ -16,9 +16,6 @@
 * [Database structure](https://github.com/CesarvanH/project-tech/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/CesarvanH/project-tech/wiki/javascript)
-* [Component](https://github.com/CesarvanH/project-tech/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/CesarvanH/project-tech/wiki/feedback)
-* [Progress](https://github.com/CesarvanH/project-tech/wiki/progress)
 * [Resources](https://github.com/CesarvanH/project-tech/wiki/resources)
