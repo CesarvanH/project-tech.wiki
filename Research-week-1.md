@@ -14,6 +14,7 @@ Bron: [eloquentjavascript Chapter 04](https://eloquentjavascript.net/04_data.htm
 Dit hoofdstuk gaat over webbrowsers en hoe de browsers allemaal javascript interpreteren maar ook allemaal op een andere manier. Het is natuurlijk erg fijn dat de gebruiker veel keuze heeft in de browser die ze gebruiken. Het enige nadeel daarvan is dat wij als web developers er altijd rekening mee moeten houden dat iedere browser iets anders werkt en dat wat je hebt gemaakt misschien niet altijd op welk webbrowser werkt. 
 
 ![image](https://user-images.githubusercontent.com/74185700/115712285-dfba6280-a374-11eb-979d-091264bb8d0a.png)
+Bron: [academickids](https://academickids.com/encyclopedia/index.php/GameBoy_Advance)
 
 Ook gaat het over het internet en hoe dat eerst is begonnen. Vroeger konden 2 computers met elkaar communiceren d.m.v een kabel (Eigenlijk net als de gameboy multiplayer) maar na een tijd werd het mogelijk om computers met elkaar te laten communiceren via het internet en waren de kabels dus niet meer nodig. 
 
