@@ -3,6 +3,7 @@ Closure is eigenlijk het toepassen van een scope om bepaalde functies of variabe
 
 Eigenlijk moet je het bekijken als een soort bubbel waarin het zich bevindt waar je volledige controle over kan hebben.
 
+JavaScript Closures | Daniel Shiffman. (2015). Shiffman
 Bron: [Shiffman](https://shiffman.net/a2z/closures/)
 
 ![](https://cdn.climatechangenews.com/files/2020/12/15103628/14533116017_52edd885b7_c-e1608028652441.jpg)
