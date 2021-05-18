@@ -23,6 +23,11 @@
 * [Week 1](https://github.com/CesarvanH/project-tech/wiki/Research-week-1)
 * [Week 2](https://github.com/CesarvanH/project-tech/wiki/Research-week-2)
 * [Week 3](https://github.com/CesarvanH/project-tech/wiki/Research-week-3)
+* [Scope](https://github.com/CesarvanH/project-tech/wiki/scope)
+* [Context](https://github.com/CesarvanH/project-tech/wiki/context)
+* [Closure](https://github.com/CesarvanH/project-tech/wiki/closure)
+* [Hoisting](https://github.com/CesarvanH/project-tech/wiki/hoisting)
+* [Progressive Enhancement](https://github.com/CesarvanH/project-tech/wiki/Progressive-Enhancement)
 
 ## Meta 
 * [Resources](https://github.com/CesarvanH/project-tech/wiki/resources)
