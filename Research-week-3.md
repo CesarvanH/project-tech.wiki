@@ -8,3 +8,8 @@ Eigenlijk zijn abstractions binnen code dus het maken van minder abstracte code 
 Ook hebben ze het over higher-order functions wat eigenlijk functies zijn die vaak andere functies besturen zodat de code gemakkelijker bekeken wordt en overzichtelijker is. Op die manier kunnen functies verduidelijkt worden en ook nog eens veel meer customizable worden. 
 
 een higher-order functie kan dus ook gebruikt worden om een functie te verslimmen en meerdere elementen/berekeningen van toepassing te maken. 
+
+Bron: [eloquentjavascript](https://eloquentjavascript.net/05_higher_order.html)
+
+![](https://mat3e.github.io/brains/img/3.jpg)
+Bron: [Expanding Brain Generator](https://mat3e.github.io/brains/)
