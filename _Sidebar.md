@@ -20,9 +20,9 @@
 * [JavaScript concepts](https://github.com/CesarvanH/project-tech/wiki/javascript)
 
 ## Research
-* [Week 1](https://github.com/CesarvanH/project-tech/wiki/Research week 1)
-* [Week 2](https://github.com/CesarvanH/project-tech/wiki/Research week 2)
-* [Week 3](https://github.com/CesarvanH/project-tech/wiki/Research week 3)
+* [Week 1](https://github.com/CesarvanH/project-tech/wiki/Research-week-1)
+* [Week 2](https://github.com/CesarvanH/project-tech/wiki/Research-week-2)
+* [Week 3](https://github.com/CesarvanH/project-tech/wiki/Research-week-3)
 
 ## Meta 
 * [Resources](https://github.com/CesarvanH/project-tech/wiki/resources)
