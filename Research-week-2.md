@@ -92,6 +92,10 @@ Al deze event handlers geven aan wat er moet gebeuren en wanneer het moet gebeur
 - Timers: voor het zetten van een tijd.
 - Set Time Out: voor delays zodat je een betere snelheid kan behouden
 
+Bron: [eloquentjavascript](https://eloquentjavascript.net/15_event.html)
+***
+
+
 ### Chapter 18: HTTP and Forms
 Dit hoofdstuk gaat over forms en hoe het http protocol werkt. buiten de html body tags bevindt zich namelijk een protocol wat er voor zorgt dat deze gegevens opgehaald kunnen worden. binnen dit protocol worden er ook nog meer gegevens opgehaald zoals de browser, content type en connectie. dit hoort bij een http protocol. eigenlijk maakt de browser dus een verzoek en geeft de server antwoord. 
 
@@ -112,3 +116,5 @@ password: Hetzelfde als tekst, maar verbergt de getypte tekst.
 checkbox: Een aan of uit schakelaar.
 radio: Een meerkeuze veld.
 file: Hiermee kan de gebruiker een bestand op zijn computer kiezen
+
+Bron: [eloquentjavascript](https://eloquentjavascript.net/18_http.html)
