@@ -11,11 +11,18 @@
 * [Command Line](https://github.com/CesarvanH/project-tech/wiki/cli)
 * [Coding standards](https://github.com/CesarvanH/project-tech/wiki/standards)
 * [Linters](https://github.com/CesarvanH/project-tech/wiki/linters)
+
 ## Server-side
 * [Templating engine](https://github.com/CesarvanH/project-tech/wiki/templating)
 * [Database structure](https://github.com/CesarvanH/project-tech/wiki/database)
+
 ## Client-side
 * [JavaScript concepts](https://github.com/CesarvanH/project-tech/wiki/javascript)
+
+## Client-side Research
+* [Week 1](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
+* [Week 2](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
+* [Week 3](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
 
 ## Meta 
 * [Resources](https://github.com/CesarvanH/project-tech/wiki/resources)
