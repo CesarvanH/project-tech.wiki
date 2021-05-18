@@ -9,6 +9,7 @@ Ook hebben ze het over higher-order functions wat eigenlijk functies zijn die va
 
 een higher-order functie kan dus ook gebruikt worden om een functie te verslimmen en meerdere elementen/berekeningen van toepassing te maken. 
 
+Higher-Order Functions :: Eloquent JavaScript. (2018). Eloquent JavaScript. 
 Bron: [eloquentjavascript](https://eloquentjavascript.net/05_higher_order.html)
 
 ![](https://mat3e.github.io/brains/img/3.jpg)
