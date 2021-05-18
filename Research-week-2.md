@@ -92,6 +92,7 @@ Al deze event handlers geven aan wat er moet gebeuren en wanneer het moet gebeur
 - Timers: voor het zetten van een tijd.
 - Set Time Out: voor delays zodat je een betere snelheid kan behouden
 
+Handling Events :: Eloquent JavaScript. (2018). Eloquent JavaScript. 
 Bron: [eloquentjavascript](https://eloquentjavascript.net/15_event.html)
 ***
 
@@ -117,4 +118,5 @@ checkbox: Een aan of uit schakelaar.
 radio: Een meerkeuze veld.
 file: Hiermee kan de gebruiker een bestand op zijn computer kiezen
 
+HTTP and Forms :: Eloquent JavaScript. (2018). Eloquent JavaScript.
 Bron: [eloquentjavascript](https://eloquentjavascript.net/18_http.html)
