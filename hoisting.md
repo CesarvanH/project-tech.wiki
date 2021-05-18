@@ -21,4 +21,5 @@ Hoisting is eigenlijk een slim javascript mechanisme om scopes te ontgaan. Het i
 `Output: ReferenceError: b is not defined`
 `*/`
 
+Wakio, M. (2021, April 25). Understanding Hoisting in JavaScript. DigitalOcean. 
 Bron: [Digitalocean](https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript#:~:text=Hoisting%20is%20a%20JavaScript%20mechanism,scope%20is%20global%20or%20local.)
