@@ -12,4 +12,5 @@ een higher-order functie kan dus ook gebruikt worden om een functie te verslimme
 Bron: [eloquentjavascript](https://eloquentjavascript.net/05_higher_order.html)
 
 ![](https://mat3e.github.io/brains/img/3.jpg)
+
 Bron: [Expanding Brain Generator](https://mat3e.github.io/brains/)
