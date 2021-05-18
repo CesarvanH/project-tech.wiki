@@ -21,8 +21,8 @@
 
 ## Research
 * [Week 1](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
-* [Week 2](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
-* [Week 3](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
+* [Week 2](https://github.com/CesarvanH/project-tech/wiki/researchweek2)
+* [Week 3](https://github.com/CesarvanH/project-tech/wiki/researchweek3)
 
 ## Meta 
 * [Resources](https://github.com/CesarvanH/project-tech/wiki/resources)
