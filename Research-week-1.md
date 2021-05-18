@@ -5,6 +5,7 @@ Omdat al deze values properties hebben moet er natuurlijk ook wat mee worden ged
 
 In deze uitleg wordt eigenlijk gebruik gemaakt van een uitleg op basis van een persoon dat in een eekhoorn verandert zoals een weerwolf maar hij weet niet waarom. Met gebruik van javascript is het mogelijk om naar alle events in zijn dag te kijken en dan met .math te kijken wanneer hij nou het meest in een eekhoorn veranderd en waarom dit gebeurd.
 
+Data Structures: Objects and Arrays :: Eloquent JavaScript. (2018). Eloquent JavaScript. 
 Bron: [eloquentjavascript Chapter 04](https://eloquentjavascript.net/04_data.html)
 
 
@@ -26,6 +27,7 @@ een website bestaat dus uit een html format. Dit is eigenlijk de taal die de str
 
 Het boek gaat natuurlijk over javascript dus ook dat wordt behandeld in dit hoofdstuk. javascript is te gebruiken binnen html met de `<script>` tags maar dit is eigenlijk niet heel gewild en er kan beter gelinkt worden naar een extern js bestand. 
 
+JavaScript and the Browser :: Eloquent JavaScript. (2018). Eloquent JavaScript. 
 Bron: [eloquentjavascript Chapter 13](https://eloquentjavascript.net/13_browser.html)
 ***
 
@@ -37,4 +39,5 @@ Zoals ik eerder heb beschreven bestaat een website eigenlijk uit een soort famil
 
 Om deze elementen te selecteren kan je javascript gebruiken en bijvoorbeeld een element selecteren op de parent of door een id dat is meegegeven. Ook is het dan mogelijk om via javascript elementen uit het document te veranderen met andere html code om bijvoorbeeld een volgorde te veranderen of allemaal andere dingen te customizen.
 
+The Document Object Model :: Eloquent JavaScript. (2018). Eloquent JavaScript. 
 Bron: [eloquentjavascript Chapter 14](https://eloquentjavascript.net/14_dom.html)
