@@ -19,7 +19,7 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/CesarvanH/project-tech/wiki/javascript)
 
-## Client-side Research
+## Research
 * [Week 1](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
 * [Week 2](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
 * [Week 3](https://github.com/CesarvanH/project-tech/wiki/researchweek1)
