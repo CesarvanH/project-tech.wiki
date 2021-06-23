@@ -9,3 +9,5 @@ Of
 _“Bestandsnaam wat is toegevoegd”_
 
 Verder bij bugfixes geef ik deze bug een korte naam wat de bug beschrijft en verwerk ik verder in de Description een diepere uitleg over de bug.
+
+![](https://github.com/CesarvanH/project-tech/blob/main/images/Screenshot%202021-06-23%20at%2015.02.05.png?raw=true)
